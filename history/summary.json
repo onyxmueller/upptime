@@ -4,22 +4,22 @@
     "url": "https://onyxmueller.net",
     "icon": "https://icons.duckduckgo.com/ip3/onyxmueller.net.ico",
     "slug": "onyx-mueller-net",
-    "status": "down",
+    "status": "up",
     "uptime": "99.85%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.79%",
-    "time": 747,
-    "timeDay": 383,
-    "timeWeek": 618,
-    "timeMonth": 694,
-    "timeYear": 748,
+    "uptimeDay": "99.02%",
+    "uptimeWeek": "99.86%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.78%",
+    "time": 746,
+    "timeDay": 401,
+    "timeWeek": 593,
+    "timeMonth": 685,
+    "timeYear": 747,
     "dailyMinutesDown": {
       "2026-04-14": 38,
       "2026-08-28": 311,
       "2026-08-27": 772,
-      "2026-12-17": 0
+      "2026-12-17": 14
     }
   },
   {
@@ -27,16 +27,16 @@
     "url": "https://marchsadness.app",
     "icon": "https://icons.duckduckgo.com/ip3/marchsadness.app.ico",
     "slug": "march-sadness-app",
-    "status": "down",
-    "uptime": "99.11%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "status": "up",
+    "uptime": "99.10%",
+    "uptimeDay": "99.03%",
+    "uptimeWeek": "99.86%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "98.69%",
     "time": 529,
-    "timeDay": 346,
-    "timeWeek": 466,
-    "timeMonth": 539,
+    "timeDay": 428,
+    "timeWeek": 471,
+    "timeMonth": 538,
     "timeYear": 517,
     "dailyMinutesDown": {
       "2026-04-14": 37,
@@ -45,7 +45,8 @@
       "2026-08-30": 1440,
       "2026-08-29": 1440,
       "2026-08-28": 1440,
-      "2026-08-27": 772
+      "2026-08-27": 772,
+      "2026-12-17": 14
     }
   }
 ]
